@@ -23,7 +23,7 @@ import com.wazzgroup.penagihanwifi.tools.TracerouteActivity;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
-
+//hello word
 public class MainActivity extends AppCompatActivity {
     private Handler handler = new Handler();
     private TextView textMeta,textTiktok,textYoutube,textCloudflare,forr;
